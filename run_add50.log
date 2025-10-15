@@ -1,0 +1,41 @@
+Realizando consulta a la API para obtener libros ordenados por autor...
+URL: http://library.demo.local/api/v1/books
+Parámetros: {'sortBy': 'author', 'includeISBN': 'true'}
+
+¡Consulta exitosa! Se encontraron 7 libros.
+La lista completa de libros se ha guardado en 'consulta_ordenada_output.txt'
+
+--- Mostrando los primeros 5 libros ---
+[
+    {
+        "id": 6,
+        "title": "Redes Cisco. CCNA Routing y Switching",
+        "author": "BastianLazcano",
+        "isbn": "210258337",
+        "publisher": "Universidad Demo",
+        "year": 2025
+    },
+    {
+        "id": 1,
+        "title": "Guía de Estudio para la Certificación CCNA Security V2.0",
+        "author": "BastianLazcano_AND_PedroOrellana",
+        "isbn": "978-0471778646"
+    },
+    {
+        "id": 2,
+        "title": "Linux for Networkers",
+        "author": "Cisco Systems Inc.",
+        "isbn": "000-0000000123"
+    },
+    {
+        "id": 3,
+        "title": "NetAcad: 20 Years Of Online-Learning",
+        "author": "Cisco Systems Inc.",
+        "isbn": "000-0000001123"
+    },
+    {
+        "id": 7,
+        "title": "Redes Avanzadas 1. DEVNET.",
+        "author": "Mister Pablo"
+    }
+]
